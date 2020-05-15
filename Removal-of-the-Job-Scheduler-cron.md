@@ -1,0 +1,1 @@
+This is cleaned up and stripped down a bit from the Drupal 7 version. I've removed the Job Scheduler requirement (as well as the Unix-like cron option that depended on it). If someone really needs that in I'm not 100% opposed to it and it could be added back. (A pull request would be accepted/reviewed/merged).
